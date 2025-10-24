@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Web con Menú</title>
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#" onclick="mostrarSeccion('inicio')">Inicio</a>
+      <a href="#" onclick="mostrarSeccion('galeria')">Galería</a>
+      <a href="#" onclick="mostrarSeccion('videos')">Vídeos</a>
+      <a href="#" onclick="mostrarSeccion('audios')">Audios</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="active">
+    <h1>¡BIENVENIDOS!</h1>
+    <p> 
+      María Fernanda Hernández Flores NL°12 NC.23415082600053
+      Mis compañeros son Agel Nicolas Hernández Delgado y Ariel Alejandra Hernández Rodriguez
+        <br><br><strong></strong> 
+    Aqui podras encontrar algunas imagenes, audios y videos del cantante "El Malilla" </p>
+  </section>
+
+  <section id="galeria">
+    <h2>Galería de Fotos</h2>
+    <div class="galeria">
+      <img src="img/foto1.jpg" alt="Foto 1">
+      <img src="img/foto2.jpg" alt="Foto 2">
+      <img src="img/foto3.jpg" alt="Foto 3">
+      <img src="img/foto4.png" alt="Foto 4">
+      <img src="img/foto5.png" alt="Foto 5">
+      <img src="img/foto6.jpg" alt="Foto 6">
+    </div>
+  </section>
+
+<section id="videos">
+  <h2>Galería de Videos</h2>
+  <div class="videos">
+    <video controls>
+      <source src="video/video1.mp4" type="video/mp4">
+      Tu navegador no soporta el video.
+    </video>
+
+    <video controls>
+      <source src="video/video2.mp4" type="video/mp4">
+      Tu navegador no soporta el video.
+    </video>
+
+    <video controls>
+      <source src="video/video3.mp4" type="video/mp4">
+      Tu navegador no soporta el video.
+    </video>
+
+    <video controls>
+      <source src="video/video4.mp4" type="video/mp4">
+      Tu navegador no soporta el video.
+    </video>
+  </div>
+</section>
+
+
+  <section id="audios">
+    <h2>Audios</h2>
+    <audio controls>
+      <source src="audio/audio1.mp3" type="audio/mpeg">
+    </audio>
+    <audio controls>
+      <source src="audio/audio2.mp3" type="audio/mpeg">
+    </audio>
+    <audio controls>
+      <source src="audio/audio3.mp3" type="audio/mpeg">
+    </audio>
+    <audio controls>
+      <source src="audio/audio4.mp3" type="audio/mpeg">
+    </audio>
+    <audio controls>
+      <source src="audio/audio5.mp3" type="audio/mpeg">
+    </audio>
+  </section>
+
+  <footer>
+    &copy; 2025- Proyecto combinacón 506
+  </footer>
+  <script src="javascript/script.js"></script>
+
+</body>
+</html>
